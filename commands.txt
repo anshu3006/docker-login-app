@@ -1,0 +1,13 @@
+open docker in background (must)
+
+go in cmd
+cd to your folder and run these commands
+
+docker build -t loginapp .
+docker image (optional)
+docker run -it loginapp
+
+
+
+will provide access for user admin
+and password password123
